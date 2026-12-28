@@ -1,7 +1,3 @@
-# new_repo2
-
-## Introduction to Git and GitHub
-
-Name: 
+# code_fighters_git_handbook
 
 Course: Introduction to Software Engineering
