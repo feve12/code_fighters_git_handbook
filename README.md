@@ -15,10 +15,10 @@ Professional Practice handbook.
 
 ## Documentation
 
-1. [Introduction](docs/introduction.md)
-2. [Basic Git Commands](docs/basic-commands.md)
-3. [Branching](docs/branching.md)
-4. [Pull Requests](docs/pull_requests.md)
+1. [Introduction](docs/01_introduction.md)
+2. [Basic Git Commands](docs/02_basic-commands.md)
+3. [Branching](docs/03_branching.md)
+4. [Pull Requests](docs/05_pull_requests.md)
 
 ## Technologies Used
 
@@ -36,7 +36,6 @@ Professional Practice handbook.
         ├── basic-commands.md
         └── branching.md
         └── pull_requests
-
 
 
 ---
