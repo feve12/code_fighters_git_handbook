@@ -10,15 +10,15 @@
 
 ## About This Project
 
-This project is a Git and GitHub handbook created
-to document the fundamental concepts and commands
-used in Git and GitHub.
+This project is a Software Engineering 
+Professional Practice handbook.
 
 ## Documentation
 
-1. [Introduction](docs/01_introduction.md)
-2. [Basic Git Commands](docs/02_basic-commands.md)
-3. [Branching](docs/03_branching.md)
+1. [Introduction](docs/introduction.md)
+2. [Basic Git Commands](docs/basic-commands.md)
+3. [Branching](docs/branching.md)
+4. [Pull Requests](docs/pull_requests.md)
 
 ## Technologies Used
 
@@ -32,9 +32,12 @@ used in Git and GitHub.
     new_repo2/
     ├── README.md
     └── docs/
-        ├── 01_introduction.md
-        ├── 02_basic-commands.md
-        └── 03_branching.md
+        ├── introduction.md
+        ├── basic-commands.md
+        └── branching.md
+        └── pull_requests
+
+
 
 ---
 
