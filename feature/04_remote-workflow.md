@@ -1,4 +1,4 @@
-# Remote Workflow
+# Remote Workflow 
 
 ## Overview
 This document describes the Git remote workflow used when collaborating on a shared project.
