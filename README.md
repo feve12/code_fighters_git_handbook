@@ -1,29 +1,43 @@
-# ISEC Lab 02 – Introduction to Git and GitHub
+# Introduction to Git and GitHub
 
-## code_fighters_git_handbook
+## Code Fighters Git Handbook
+
+### Project Information
 
 - University: Addis Ababa Science and Technology University
 - Course: Introduction to Software Engineering
 - Group Size: 5 Members
 
-## Group Contributions
+## About This Project
 
-### Member 1 – Team Leader
-Repository management and project organization.
+This project is a Software Engineering 
+Professional Practice handbook.
 
-### Member 2 – Git Basics
-See sections/01-git-basics.md
+## Documentation
 
-### Member 3 – GitHub Basics
-See sections/02-github-basics.md
+1. [Introduction](docs/01_introduction.md)
+2. [Basic Git Commands](docs/02_basic-commands.md)
+3. [Branching](docs/03_branching.md)
+4. [Pull Requests](docs/05_pull_requests.md)
 
-### Member 4 – Branches and Pull Requests
-See sections/03-branches-and-pull-requests.md
+## Technologies Used
 
-### Member 5 – Collaboration and Merge Conflicts
-See sections/04-collaboration-and-conflicts.md
+- Git
+- GitHub
+- Markdown
+- Visual Studio Code
 
-## Conclusion
+## Project Structure
 
-This practical demonstrates Git, GitHub,
-version control, and team collaboration.
+    new_repo2/
+    ├── README.md
+    └── docs/
+        ├── introduction.md
+        ├── basic-commands.md
+        └── branching.md
+        └── pull_requests
+
+
+---
+
+Code Fighters Git Handbook
