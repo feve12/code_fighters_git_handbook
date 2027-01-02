@@ -8,7 +8,7 @@
 - Course: Introduction to Software Engineering
 - Group Size: 5 Members
 
-## Tean Memebers
+## TeaM Memebers
 1, Eman Desalegn Abebe CEP0054/18
 
 ## About This Project
