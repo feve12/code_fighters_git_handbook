@@ -8,7 +8,7 @@
 - Course: Introduction to Software Engineering
 - Group Size: 5 Members
 
-## TeaM Memebers
+## Team Memebers
 1, Feven Terefe [Maintainer] CEP0064/18
 3, Eman Desalegn Abebe [Contributor] CEP0054/18
 
