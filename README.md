@@ -9,11 +9,11 @@
 - Group Size: 5 Members
 
 ## Team Memebers
-1, Feven Terefe   [Maintainer] CEP0064/18
-1, Elham Miftah   [Contributor] CEP0051/18
-3, Eman Desalegn Abebe   [Contributor] CEP0054/18
-4, Eyob Arega   [Contributor] CEP0061/18
-5, Emran Mohammed   [Contributor] CEP0055/18
+1. Feven Terefe   [Maintainer] CEP0064/18
+2. Elham Miftah   [Contributor] CEP0051/18
+3. Eman Desalegn Abebe   [Contributor] CEP0054/18
+4. Eyob Arega   [Contributor] CEP0061/18
+5. Emran Mohammed   [Contributor] CEP0055/18
 
 ## About This Project
 
