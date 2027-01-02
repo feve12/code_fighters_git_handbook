@@ -1,4 +1,4 @@
-Code of Ethics and Professional Conduct
+# Code of Ethics and Professional Conduct
 
 1. Introduction
 
