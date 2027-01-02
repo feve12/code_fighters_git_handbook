@@ -1,4 +1,4 @@
-# Introduction to Git and GitHub
+# Software Engineering Professional Practice
 
 ## Code Fighters Git Handbook
 
