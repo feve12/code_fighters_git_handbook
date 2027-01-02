@@ -1,7 +1,7 @@
 # Introduction to Git and GitHub
 
 ## Code Fighters Git Handbook
-
+## 3, Eman Desalegn Abebe [Contributor] CEP0054/18
 ### Project Information
 
 - University: Addis Ababa Science and Technology University
